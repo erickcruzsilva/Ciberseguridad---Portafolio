@@ -1,1 +1,1 @@
-Aqui se subieron las diferentes misiones que se desarrollaron en todo el laboratorio practico, donde se subió evidencias fotográficas de cada misión, con sus respectivos comandos y desarrollo completo usado para solucionar las misiones.
+**Aqui se subieron las diferentes misiones que se desarrollaron en todo el laboratorio practico, donde se subió evidencias fotográficas de cada misión, con sus respectivos comandos y desarrollo completo usado para solucionar las misiones.**
