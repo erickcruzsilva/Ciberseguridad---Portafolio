@@ -1,6 +1,6 @@
 # Portafolio de Ciberseguridad
 
-## Sobre mí
+**Sobre mí**
 
 Soy estudiante de noveno semestre de Ingeniería Electrónica
 en la Universidad del Quindío, donde he orientado mi formación
@@ -22,14 +22,14 @@ competencias adquiridas en ciberseguridad, especialmente en
 la protección de sistemas de control industrial (ICS),
 tecnologías operacionales (OT) e infraestructuras críticas.
 
-## Sobre el portafolio
+**Sobre el portafolio**
 
 Este espacio tiene como propósito documentar mi crecimiento
 profesional y técnico en ciberseguridad, recopilando experiencias
 prácticas, conocimientos adquiridos y metodologías aplicadas
 durante mi proceso de aprendizaje.
 
-## Áreas de interés
+**Áreas de interés**
 
 - Análisis SOC y operaciones de seguridad.
 - Detección de amenazas y respuesta ante incidentes.
